@@ -1,0 +1,21 @@
+# Pliki generowane przez Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+
+# Artefakty kompilacji
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.tlog
+*.log
+*.iobj
+*.ipdb
+*.exe
+
+# Ustawienia użytkownika
+*.user
+*.suo
